@@ -1,0 +1,4 @@
+interface:
+  display_name: "新媒体账号数据复盘"
+  short_description: "核对账号数据与统计周期，分析内容表现、涨粉及受众，生成有截图依据的周报月报"
+  default_prompt: "使用 $social-media-review 根据这些后台表格和截图制作本期账号复盘，写清阶段性亮点、重点改进方向及下一轮验证动作。"
